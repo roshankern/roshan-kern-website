@@ -46,9 +46,9 @@ export const SECTIONS: Section[] = [
         links: [{ label: "GitHub", href: "https://github.com/roshankern/prior_weighted_partner_average" }],
         image: {
           src: "/projects/pwpa.png",
-          alt: "PWPA overview: priors selected by recursive feature elimination, gates fitted on a weighted partner average, and PWPA against the models in PIE's paper on six metrics",
-          width: 2431,
-          height: 3151,
+          alt: "PWPA overview: priors selected by recursive feature elimination, gates fitted on a weighted partner average, PWPA against the models in PIE's paper on six metrics, and training cost against PIE",
+          width: 3231,
+          height: 2531,
         },
       },
       {
