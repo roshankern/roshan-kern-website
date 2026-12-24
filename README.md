@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# roshankern.com
 
-## Getting Started
+Roshan Kern's personal website, built with Next.js 15 (App Router), React 19, Tailwind CSS 4, MDX and three.js.
 
-First, run the development server:
+## Running it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build
+npm start       # serves the build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Dev writes to `.next-dev` and build writes to `.next`, so both can run at once (see `next.config.ts`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Where things live
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/cv.ts`: the home page text
+- `app/components/Hero.tsx`, `Sections.tsx`: the home page layout; the profile links are in `Hero.tsx`
+- `app/components/field.ts`, `MarginField.tsx`: the dots drifting in the margins
+- `app/components/closing/`: the closing scene at the foot of the home page
+- `app/writing/`: posts, reachable by URL only (`/writing`, `/writing/<slug>`), not linked from the home page
+- `mdx-components.tsx`: styling for every Markdown element, and the figures posts can use without importing
+- `app/anyderm/`: the `/anyderm` page
+- `public/Roshan_Kern_CV.pdf`: the CV PDF
 
-## Learn More
+## Adding a post
 
-To learn more about Next.js, take a look at the following resources:
+1. Add an entry (`slug`, `title`, `date`, `description`) to `POSTS` in `app/writing/posts.ts`.
+2. Create `app/writing/<slug>/` and copy in `layout.tsx` from an existing post.
+3. Add `page.mdx`, starting with the lines below, then write the post in Markdown, including its title and date.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```mdx
+import { postBySlug } from "../posts";
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+export const metadata = postBySlug("<slug>");
+```
 
-## Deploy on Vercel
+## Scripts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+`scripts/closing-png.ts` renders closing-scene figures to a PNG, for checking them without a browser:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+node --no-warnings --import ./scripts/ts-resolve.mjs scripts/closing-png.ts out.png helix laptop brain
+```

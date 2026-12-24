@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { SECTIONS, type Item, type Section } from "../cv";
 
@@ -91,15 +90,7 @@ export function Sections() {
                   row={
                     <>
                       <div className="flex items-baseline gap-3">
-                        <span className="font-medium">
-                          {i.href ? (
-                            <Link href={i.href} className="underline decoration-black/20 underline-offset-4 transition-colors hover:decoration-black">
-                              {i.title}
-                            </Link>
-                          ) : (
-                            i.title
-                          )}
-                        </span>
+                        <span className="font-medium">{i.title}</span>
                         <span className="ml-auto shrink-0 text-sm tabular-nums text-black/40">{i.date}</span>
                         {canExpand(i) ? <Chevron className="self-center" /> : <span className="w-4" />}
                       </div>

@@ -3,14 +3,10 @@
  * (title + summary); `details` and `links` are what its chevron expands to.
  */
 
-import { postsByDate } from "./writing/posts";
-
 export type Link = { label: string; href: string };
 
 export type Item = {
   title: string;
-  /** Where the title links, for an item that is a page of its own (a post). */
-  href?: string;
   /** Where or what: the lab, company or venue. */
   sub?: string;
   date?: string;
@@ -26,8 +22,7 @@ export type Section = { id: string; title: string; link?: Link; items: Item[] };
 export const INTRO =
   "I use computation to understand and improve biology. I am currently pursuing my PhD in Biological Engineering at MIT. I care deeply about health, technology, and animals.";
 
-// shortcut: Scholar author search, swap for the profile URL (citations?user=...) once known.
-const SCHOLAR = "https://scholar.google.com/scholar?q=%22Roshan+Kern%22";
+const SCHOLAR = "https://scholar.google.com/citations?user=Odynd38AAAAJ";
 
 export const SECTIONS: Section[] = [
   {
@@ -209,23 +204,13 @@ export const SECTIONS: Section[] = [
     ],
   },
   {
-    id: "writing",
-    title: "Writing",
-    // every post in app/writing/posts.ts, newest first, at its existing URL
-    items: postsByDate().map((p) => ({
-      title: p.title,
-      href: `/writing/${p.slug}`,
-      date: p.date.slice(0, 4),
-      summary: p.description || undefined,
-    })),
-  },
-  {
     id: "awards",
     title: "Awards",
     items: [
       { title: "MIT Prize for Open Data", date: "2026", summary: "For Brieflow." },
       { title: "MIT Presidential Fellowship", date: "2026" },
       { title: "Telora Fellowship", date: "2026", summary: "$50k and mentorship to start a company." },
+      { title: "AISF Capstone Hackathon, First Place", date: "2026", summary: "MIT AI Alignment. $2,500 team prize for a one-day AI safety project." },
       { title: "Case Alumni Association Junior Senior Scholar", date: "2024" },
       { title: "Dean's High Honors List", date: "2024", summary: "Case Western Reserve University." },
       { title: "Cancer-focused Summer Undergraduate Research Fellowship", date: "2023", summary: "Case Western Reserve University." },
