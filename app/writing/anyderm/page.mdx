@@ -42,15 +42,11 @@ It didn't feel like they took my acne seriously, even though there was nothing m
 As diagnostics and the cost of intelligence approach zero, I find myself wondering what the future looks like for others with skin conditions.
 New devices like the [Lumeria Lumoscope](https://lumeria.skin/buy) and [OpenDerm](https://openderm.github.io) have validated that others are wondering as well.
 
-<div data-lead>
-
 In this whitepaper, I outline my aim to build the highest information:cost system in dermatology.
 I hypothesize that for under $500, I can build a hardware + software system that captures enough information to make valuable clinical decisions in dermatology.
 In particular, I hope to utilize consumer smartphone cameras, open-source robotics, and AI-driven reasoning to inform acne patients about the best way to address their condition.
 Macro and micro scans would enable measurement of inflammatory lesion count and size, the erythema around each lesion, the fraction of follicles that are plugged, porphyrin fluorescence from *C. acnes*, and the post-inflammatory marks left behind as lesions heal.
 Tracked across the same follicles week after week, those features become a hyper-personalized acne diagnosis, treatment plan, and intervention tracker.
-
-</div>
 
 </section>
 
@@ -74,12 +70,8 @@ Wide-field scanners capture the whole face, but too coarsely to study a single f
 Robotic scanners get close enough to resolve one, but the ones that exist cost thousands of dollars and live in clinics.
 Smartphone imaging is the only tier you would actually use every week, and it is the tier with nothing holding the camera still.
 
-<div data-statement>
-
 Nothing currently exists to get high quality, cheap, longitudinal data for acne.
 This is the gap that AnyDerm is designed to fill.
-
-</div>
 
 </section>
 
@@ -89,15 +81,11 @@ This is the gap that AnyDerm is designed to fill.
 
 ### Design
 
-<div data-lead>
-
 What does it take to photograph the same square millimeter of skin two weeks apart?
 You need the camera in the same place, pointed the same way, at the same distance, lit the same way.
 And you need to know which square millimeter you got.
 AnyDerm is a 3D printed robot arm that carries a phone and a small light around a face.
 It images in 3 different modailites off one head.
-
-</div>
 
 | Mode | How | What it sees |
 | --- | --- | --- |
@@ -146,11 +134,9 @@ We can extract the following dermatology features from each scan.
 After multiple scans from an acne patient, we can create an intra-patient and inter-patient dataset to determine how to best help everyone.
 
 ### Summary
-<dl>
-<div><dt>Total Cost:</dt><dd>$355</dd></div>
-<div><dt>Manipulation:</dt><dd>six degrees of freedom, a ~40 cm reach envelope, and a 5 cm working distance, with about 0.43° of backlash in the joints.</dd></div>
-<div><dt>Imaging:</dt><dd>three imaging modalities, a whole-face coarse pass at around 100 µm per pixel in about a minute, and targeted high-magnification tiles at 5–8 µm per pixel.</dd></div>
-</dl>
+**Total Cost:** $355\
+**Manipulation:** six degrees of freedom, a ~40 cm reach envelope, and a 5 cm working distance, with about 0.43° of backlash in the joints.\
+**Imaging:** three imaging modalities, a whole-face coarse pass at around 100 µm per pixel in about a minute, and targeted high-magnification tiles at 5–8 µm per pixel.
 
 </section>
 
@@ -181,10 +167,6 @@ How fast we can measure changes is still limited by biology though.
 A realistic estimate for how fast we can notice skin health changing is 3 weeks.
 Note that for many acne treatments, skin can actually get worse before it gets better which will further delay signifcant results.
 
-</section>
-
-<section data-dark>
-
 The animation below demonstrates the level of detail we should be able to see in our system. 
 The scale models the iPhone 17 1x Camera + Dermalight DL1 10x Zoom.
 
@@ -196,56 +178,32 @@ The scale models the iPhone 17 1x Camera + Dermalight DL1 10x Zoom.
 
 ## Roadmap
 
-<div data-steps>
-
-<div>
-
 ### 1. Handhelp Finger Scan + Stich
 
 Hold my phone with my right hand and scan the middle finger on my left hand.
 This is a simple test of how high quality of a skin mapping we can get with the 1x camera and simple stitching.
-
-</div>
-
-<div>
 
 ### 2. RGB 3D Finger Scan
 
 Mount phone on robot, have it perform the same scan.
 See how well it can produce a skin mapping with 1x camera in RGB.
 
-</div>
-
-<div>
-
 ### 3. RGB 3D Face Scan
 
 Same test as above but now with a face.
 How much facial skin quality can we get with RGB camera?
 
-</div>
-
-<div>
-
 ### 4. Full 3D Face Scan
 
 Same test as above but now will all 3 lighting methods.
-
-</div>
-
-<div>
 
 ### 5. Longitudinal Face Data
 
 Repeat scan above multiple times and see how well we can measure changes.
 
-</div>
-
-</div>
-
 </section>
 
-<section id="risks" data-rows>
+<section id="risks">
 
 ## Risks
 

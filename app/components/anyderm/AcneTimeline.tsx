@@ -274,7 +274,6 @@ export default function AcneTimeline() {
       <p className={styles.sees} aria-live="polite">
         {LIGHTS.find((l) => l.id === light)!.sees}
       </p>
-      <figcaption className={styles.note}>Simulated. The image is 4.5 mm wide.</figcaption>
     </figure>
   );
 }

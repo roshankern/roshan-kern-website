@@ -1,5 +1,4 @@
 import styles from "../../components/anyderm/anyderm.module.css";
-import { figtree } from "../../fonts";
 
 /** The paper's own section titles, for the bar that stays at the top. */
 const SECTIONS = [
@@ -12,11 +11,7 @@ const SECTIONS = [
   ["conclusion", "Conclusion"],
 ];
 
-/**
- * The whitepaper is set like a product page. Its styles are unlayered CSS under
- * this one class, so they win over the shared Tailwind classes in
- * mdx-components.tsx here and leave every other post alone.
- */
+/** Adds the section bar and full-width figures. The styles sit under one class, so other posts are untouched. */
 export default function AnyDermLayout({
   children,
 }: {
@@ -24,9 +19,8 @@ export default function AnyDermLayout({
 }) {
   return (
     <article
+      // Text keeps the shared look from mdx-components.tsx, as in every other post.
       className={styles.article}
-      // San Francisco on Apple devices, the site's own face everywhere else.
-      style={{ fontFamily: `-apple-system, BlinkMacSystemFont, ${figtree.style.fontFamily}` }}
     >
       <nav className={styles.bar} aria-label="Sections">
         <div>

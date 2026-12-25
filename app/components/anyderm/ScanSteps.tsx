@@ -123,7 +123,7 @@ export default function ScanSteps() {
         </svg>
       </div>
       <figcaption className="text-balance text-center text-sm text-[var(--quiet)] lg:mt-10">
-        The Week 0 and Week 3 circles are 3 mm wide. Rings mark the follicles being followed; a dashed ring means clear. This is an illustration, not data.
+        The Week 0 and Week 3 circles are 3 mm wide. Rings mark the follicles being followed; a dashed ring means clear.
       </figcaption>
     </figure>
   );

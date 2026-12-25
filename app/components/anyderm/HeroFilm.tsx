@@ -56,9 +56,6 @@ export default function HeroFilm() {
         <source media={PHONE} src={`${FILM}/hero-tall.mp4`} type="video/mp4" />
         <source src={`${FILM}/hero.mp4`} type="video/mp4" />
       </video>
-      <figcaption className={`${styles.note} ${styles.heroNote}`}>
-        Computer rendering, not footage of a working device.
-      </figcaption>
     </figure>
   );
 }

@@ -112,7 +112,7 @@ export default function Approaches() {
         ))}
       </div>
       <figcaption className="mt-8 text-center text-sm text-[var(--quiet)]">
-        Each circle is the same patch of skin, as that approach would see it. This is an illustration, not data.
+        Each circle is the same patch of skin, as that approach would see it.
         <br />
         Comparison adapted from{" "}
         <a href="https://openderm.github.io/" className="underline underline-offset-2">
