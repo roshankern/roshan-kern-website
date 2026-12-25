@@ -1,10 +1,6 @@
 import type { MDXComponents } from "mdx/types";
 import MindStateFigure from "./app/components/MindStateFigure";
 import ProfilePlot from "./app/components/ProfilePlot";
-import ApproachesFigure from "./app/components/ApproachesFigure";
-import StitchFigure from "./app/components/StitchFigure";
-import FableAcneProgression from "./app/components/fable-skin/FableAcneProgression";
-import RobotScanFigure from "./app/components/robot-scan/RobotScanFigure";
 
 /**
  * Every markdown element gets its styling here, once, so a post's .mdx file
@@ -115,10 +111,6 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     // Figures, available in every post without an import.
     MindStateFigure,
     ProfilePlot,
-    ApproachesFigure,
-    StitchFigure,
-    FableAcneProgression,
-    RobotScanFigure,
 
     ...components,
   };
